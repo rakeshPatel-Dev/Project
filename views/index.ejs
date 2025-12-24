@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Create User</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-950 text-gray-100 min-h-screen flex items-center justify-center">
+
+  <div class="w-full max-w-md bg-gray-900 rounded-2xl shadow-xl p-8">
+    
+    <h1 class="text-2xl font-bold text-center mb-2">Create Account</h1>
+    <p class="text-gray-400 text-sm text-center mb-6">
+      Register to access the system
+    </p>
+
+    <form action="/register" method="post" class="space-y-4">
+
+      <!-- Name -->
+      <div>
+        <label class="text-sm text-gray-300">Full Name</label>
+        <input
+          type="text"
+          name="name"
+          placeholder="John Doe"
+          required
+          class="w-full mt-1 px-4 py-2 rounded-lg bg-gray-800 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+        />
+      </div>
+
+      <!-- Username -->
+      <div>
+        <label class="text-sm text-gray-300">Username</label>
+        <input
+          type="text"
+          name="username"
+          placeholder="johndoe"
+          required
+          class="w-full mt-1 px-4 py-2 rounded-lg bg-gray-800 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+        />
+      </div>
+
+      <!-- Email -->
+      <div>
+        <label class="text-sm text-gray-300">Email</label>
+        <input
+          type="email"
+          name="email"
+          placeholder="john@example.com"
+          required
+          class="w-full mt-1 px-4 py-2 rounded-lg bg-gray-800 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+        />
+      </div>
+
+      <!-- Password -->
+      <div>
+        <label class="text-sm text-gray-300">Password</label>
+        <input
+          type="password"
+          name="password"
+          placeholder="••••••••"
+          required
+          class="w-full mt-1 px-4 py-2 rounded-lg bg-gray-800 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+        />
+      </div>
+
+      <!-- Age -->
+      <div>
+        <label class="text-sm text-gray-300">Age</label>
+        <input
+          type="number"
+          name="age"
+          min="1"
+          placeholder="18"
+          required
+          class="w-full mt-1 px-4 py-2 rounded-lg bg-gray-800 border border-gray-700 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+        />
+      </div>
+
+      <!-- Button -->
+      <button
+        type="submit"
+        class="w-full mt-6 bg-indigo-600 hover:bg-indigo-700 transition rounded-lg py-2 font-semibold"
+      >
+        Create Account
+      </button>
+
+      <!-- login link -->
+      <p class="text-sm text-center text-gray-400 mt-4">
+        Already have an account?
+        <a href="/login" class="text-indigo-400 hover:underline">
+          Log In
+        </a>
+      </p>
+
+    </form>
+  </div>
+
+</body>
+</html>

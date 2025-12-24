@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edit Post</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-950 text-gray-100 min-h-screen flex items-center justify-center">
+
+  <div class="w-full max-w-xl bg-gray-900 rounded-2xl p-6 shadow-lg border border-gray-800">
+
+    <!-- Header -->
+    <div class="mb-4">
+      <h1 class="text-xl font-semibold">Edit Post</h1>
+      <p class="text-sm text-gray-400">
+        Make changes and save your post
+      </p>
+    </div>
+
+    <!-- Post Author -->
+    <div class="flex items-center gap-3 mb-4 text-sm text-gray-400">
+      <span class="font-medium text-gray-200">@<%= user.username %></span>
+      <span>•</span>
+      <span>Editing your post</span>
+    </div>
+
+    <!-- Edit Form -->
+    <form method="POST" action="/posts/edit/<%= post._id %>" class="space-y-4">
+
+      <textarea
+        name="content"
+        rows="5"
+        required
+        class="w-full bg-gray-800 border border-gray-700 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-indigo-500 resize-none"
+      ><%= post.content %></textarea>
+
+      <!-- Actions -->
+      <div class="flex justify-end gap-3 pt-2">
+
+        <a
+          href="/profile"
+          class="px-4 py-2 rounded-lg bg-gray-700 hover:bg-gray-600 text-sm"
+        >
+          Cancel
+        </a>
+
+        <button
+          type="submit"
+          class="px-5 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-700 font-medium text-sm"
+        >
+          Update Post
+        </button>
+
+      </div>
+
+    </form>
+
+  </div>
+
+</body>
+</html>
